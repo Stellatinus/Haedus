@@ -266,16 +266,11 @@ ul {
   gap: 8px;
 }
 
-.brand i {
+.brand svg {
   width: 22px;
   height: 22px;
-  border-radius: 6px;
-  background: var(--primary);
-  display: grid;
-  place-items: center;
-  color: var(--primary-fg);
-  font: 700 11px/1 Inter, sans-serif;
-  font-style: normal;
+  flex: none;
+  display: block;
 }
 
 .nav__tabs {

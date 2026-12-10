@@ -31,6 +31,11 @@ public partial class App : Application
             Height = 820,
         };
 
+#if WINDOWS
+        // Bordo stondato della finestra (Windows 11): si applica quando la finestra nativa esiste.
+        window.HandlerChanged += (_, _) => Haedus.App.WinUI.WindowCorners.Apply(window);
+#endif
+
         // Chiusura con una trascrizione in corso: si annulla il job e si liberano le risorse native.
         window.Destroying += (_, _) => _transcription.Dispose();
 

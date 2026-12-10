@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <rect width="512" height="512" fill="url(#bg)" />
+
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="72%">
+      <stop offset="0" stop-color="#1c0f33" />
+      <stop offset="0.55" stop-color="#0f0720" />
+      <stop offset="1" stop-color="#07030e" />
+    </radialGradient>
+    <linearGradient id="facetL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a97cf7" />
+      <stop offset="1" stop-color="#7b41e0" />
+    </linearGradient>
+    <linearGradient id="facetR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" />
+      <stop offset="1" stop-color="#6526c4" />
+    </linearGradient>
+    <g id="burstLong">
+      <path d="M256 14 L212 198 L256 220 Z" fill="url(#facetL)" />
+      <path d="M256 14 L256 220 L300 198 Z" fill="url(#facetR)" />
+    </g>
+    <g id="burstShort">
+      <path d="M256 54 L220 198 L256 214 Z" fill="url(#facetL)" />
+      <path d="M256 54 L256 214 L292 198 Z" fill="url(#facetR)" />
+    </g>
+  </defs>
+
+  <g>
+  <use xlink:href="#burstLong" transform="rotate(0.0 256 256)" />
+  <use xlink:href="#burstShort" transform="rotate(22.5 256 256)" />
+  <use xlink:href="#burstLong" transform="rotate(45.0 256 256)" />
+  <use xlink:href="#burstShort" transform="rotate(67.5 256 256)" />
+  <use xlink:href="#burstLong" transform="rotate(90.0 256 256)" />
+  <use xlink:href="#burstShort" transform="rotate(112.5 256 256)" />
+  <use xlink:href="#burstLong" transform="rotate(135.0 256 256)" />
+  <use xlink:href="#burstShort" transform="rotate(157.5 256 256)" />
+  <use xlink:href="#burstLong" transform="rotate(180.0 256 256)" />
+  <use xlink:href="#burstShort" transform="rotate(202.5 256 256)" />
+  <use xlink:href="#burstLong" transform="rotate(225.0 256 256)" />
+  <use xlink:href="#burstShort" transform="rotate(247.5 256 256)" />
+  <use xlink:href="#burstLong" transform="rotate(270.0 256 256)" />
+  <use xlink:href="#burstShort" transform="rotate(292.5 256 256)" />
+  <use xlink:href="#burstLong" transform="rotate(315.0 256 256)" />
+  <use xlink:href="#burstShort" transform="rotate(337.5 256 256)" />
+  </g>
+  <circle cx="256" cy="256" r="92" fill="#1b1030" stroke="#0b0614" stroke-width="13" />
+  <path d="M218 182 H282 L308 208 V316 A14 14 0 0 1 294 330 H218 A14 14 0 0 1 204 316 V196 A14 14 0 0 1 218 182 Z" fill="#8f5cf7" />
+  <path d="M282 182 L308 208 H282 Z" fill="#5b21b6" />
+  <g stroke="#1b1030" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M222 208 H282" />
+    <path d="M222 226 H270" />
+    <path d="M196 262 H214 L222 246 L232 278 L242 238 L252 288 L262 248 L270 262 H316" />
+    <path d="M222 292 H288" />
+    <path d="M222 310 H272" />
+  </g>
+</svg>

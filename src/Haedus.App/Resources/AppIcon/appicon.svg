@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="456" height="456" viewBox="0 0 456 456" xmlns="http://www.w3.org/2000/svg">
-  <!-- Sfondo della sidebar (token nav del tema predefinito). Derivato da ui/src/components/Logo.tsx. -->
-  <rect width="456" height="456" fill="#232323" />
+<svg width="456" height="456" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sfondo del logo: tile arrotondata. Il segno è in appiconfg.svg. -->
+  <rect width="512" height="512" rx="112" fill="#0b0616" />
 </svg>
