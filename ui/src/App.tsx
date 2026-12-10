@@ -6,6 +6,7 @@ import { ErrorBoundary } from './ErrorBoundary';
 import { FileList, type Selection } from './components/FileList';
 import { HistoryPanel } from './components/HistoryPanel';
 import { Icon, type IconName } from './components/Icon';
+import { Logo } from './components/Logo';
 import { ModelsPanel } from './components/ModelsPanel';
 import { SettingsPanel } from './components/SettingsPanel';
 import { StartPage } from './components/StartPage';
@@ -162,7 +163,8 @@ function Shell({ app }: { app: HaedusState }) {
     <div className="app">
       <header className="nav">
         <div className="brand" title={t('localBadgeTitle')}>
-          <i aria-hidden="true">C</i>Haedus
+          <Logo />
+          Haedus
         </div>
         <nav className="nav__tabs" aria-label={t('sections')}>
           {tabs.map((item) => (
